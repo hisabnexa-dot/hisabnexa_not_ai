@@ -1,0 +1,10 @@
+{
+  "name": "HisabNexa",
+  "description": "Smart Business Manager for Bangladesh — Digital Khata, Accounting, Inventory, POS, Invoicing, and Subscription Management.",
+  "requestFramePermissions": [
+    "CAMERA"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
